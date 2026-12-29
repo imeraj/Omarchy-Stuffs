@@ -8,4 +8,4 @@ omarchy channel set edge
 
 echo
 echo "=== Step 1 complete. Reboot now: sudo reboot ==="
-echo "=== After reboot, run: bash /home/meraj/02-touchid-optin.sh ==="
+echo "=== After reboot, run: bash $(dirname "$0")/02-touchid-optin.sh ==="

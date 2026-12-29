@@ -35,4 +35,4 @@ printf '%s\n' "# The owner turned on Touch ID; omarchy-mac's disable-fingerprint
 echo
 echo "=== Calibration installed and agreement recorded. Reboot now: sudo reboot ==="
 echo "=== After reboot check: cat /run/omarchy-mac/touchid (expect: ready) ==="
-echo "=== Then enroll: omarchy setup security fingerprint --terminal ==="
+echo "=== Then enroll: omarchy security fingerprint --terminal ==="
